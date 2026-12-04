@@ -106,14 +106,14 @@
 <h2 align="center">📊 GitHub Statistics</h2>
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=sriram-alagappan&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"
+    src="./profile/stats.svg"
     alt="Sriram's GitHub Statistics"
   />
 </p>
 <h3 align="center">💻 Most Used Languages</h3>
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=sriram-alagappan&layout=compact&theme=tokyonight&hide_border=true"
+    src="./profile/top-langs.svg"
     alt="Most Used Languages"
   />
 </p>
