@@ -36,3 +36,9 @@
   <li>🚀 Associate Head at CSAU</li>
   <li>🎯 Aspiring Software Engineer, always eager to learn and build</li>
 </ul>
+
+<h2 align="center">⚙️ Languages and Technologies</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,html,css,js,mysql,git,github,vscode&theme=dark" />
+</p>
