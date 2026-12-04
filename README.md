@@ -68,7 +68,7 @@
       </p>
     </td>
 
-    <td width="50%">
+  <td width="50%">
       <h3 align="center">
         SwiggOne
       </h3>
@@ -87,6 +87,6 @@
           <b>View Repository →</b>
         </a>
       </p>
-    </td>
+  </td>
   </tr>
 </table>
