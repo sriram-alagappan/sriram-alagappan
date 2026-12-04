@@ -90,3 +90,34 @@
   </td>
   </tr>
 </table>
+
+<h2 align="center">🔥 LeetCode Statistics</h2>
+
+<p align="center">
+  <a href="https://leetcode.com/u/sriram_211207/">
+    <img
+      src="https://leetcard.jacoblin.cool/sriram_211207?theme=dark"
+      alt="Sriram's LeetCode Statistics"
+    />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://leetcode.com/u/sriram_211207/">
+    <img
+      src="https://img.shields.io/badge/LeetCode-330%2B%20Problems%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"
+      alt="330+ LeetCode Problems Solved"
+    />
+  </a>
+</p>
+
+<h3 align="center">📅 LeetCode Submission Activity</h3>
+
+<p align="center">
+  <a href="https://leetcode.com/u/sriram_211207/">
+    <img
+      src="https://leetcard.jacoblin.cool/sriram_211207?ext=heatmap&amp;theme=dark"
+      alt="LeetCode Submission Heatmap"
+    />
+  </a>
+</p>
