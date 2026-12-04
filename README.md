@@ -124,21 +124,3 @@
     alt="GitHub Contribution Streak"
   />
 </p>
-<table>
-  <tr>
-    <td width="50%">
-      <img
-        src="https://github-readme-stats.vercel.app/api?username=sriram-alagappan&show_icons=true&theme=tokyonight&hide_border=true"
-        width="100%"
-        alt="GitHub Statistics"
-      />
-    </td>
-  <td width="50%">
-      <img
-        src="https://github-readme-stats.vercel.app/api/top-langs/?username=sriram-alagappan&layout=compact&theme=tokyonight&hide_border=true"
-        width="100%"
-        alt="Most Used Languages"
-      />
-  </td>
-  </tr>
-</table>
