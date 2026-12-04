@@ -42,3 +42,51 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=c,cpp,java,python,html,css,js,mysql,git,github,vscode&theme=dark" />
 </p>
+
+<h2 align="center">🚀 Featured Projects</h2>
+
+<table>
+  <tr>
+    <td width="50%">
+      <h3 align="center">
+        Second Largest Visualizer
+      </h3>
+      <p align="center">
+        An interactive visualization of the
+        one-pass algorithm for finding the
+        second-largest distinct element in an array.
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white">
+        <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white">
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
+      </p>
+      <p align="center">
+        <a href="https://github.com/sriram-alagappan/second-largest-visualizer">
+          <b>View Repository →</b>
+        </a>
+      </p>
+    </td>
+
+    <td width="50%">
+      <h3 align="center">
+        SwiggOne
+      </h3>
+      <p align="center">
+        A food delivery management REST API
+        built using Spring Boot and MySQL
+        to manage food items, customers and orders.
+      </p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white">
+        <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white">
+        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white">
+      </p>
+      <p align="center">
+        <a href="https://github.com/sriram-alagappan/SwiggOne">
+          <b>View Repository →</b>
+        </a>
+      </p>
+    </td>
+  </tr>
+</table>
