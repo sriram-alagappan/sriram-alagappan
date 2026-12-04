@@ -1,16 +1,19 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**sriram-alagappan/sriram-alagappan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  <h1>Hey there! 👋 I'm Sriram</h1>
 
-Here are some ideas to get you started:
+  <h3>
+    Computer Science Engineering Student
+    at College of Engineering, Guindy
+  </h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  <p>
+    Aspiring Software Engineer | C++ Programmer |
+    Problem Solver
+  </p>
+
+  <a href="https://leetcode.com/u/sriram_211207/">
+    <img src="https://img.shields.io/badge/LeetCode-330%20Problems%20Solved-orange?style=for-the-badge&logo=leetcode">
+  </a>
+
+</div>
