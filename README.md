@@ -9,7 +9,7 @@
     Problem Solver
   </p>
   <a href="https://leetcode.com/u/sriram_211207/">
-    <img src="https://img.shields.io/badge/LeetCode-370%20Problems%20Solved-orange?style=for-the-badge&logo=leetcode">
+    <img src="https://img.shields.io/badge/LeetCode-400%20Problems%20Solved-orange?style=for-the-badge&logo=leetcode">
   </a>
 </div>
 <h2>👨‍💻 About Me</h2>
