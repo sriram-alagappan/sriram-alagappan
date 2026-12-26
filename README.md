@@ -21,7 +21,7 @@
 <ul>
   <li>🎓 Pursuing B.E. Computer Science and Engineering — CEG'29</li>
   <li>💡 Interested in Software Development and Problem Solving</li>
-  <li>🧠 Solved 370+ problems on LeetCode</li>
+  <li>🧠 Solved 400+ problems on LeetCode</li>
   <li>💻 Currently strengthening my skills in C++, Java, OOP and DSA</li>
   <li>🌐 Exploring Web Development with HTML, CSS and JavaScript</li>
   <li>🤝 Junior Coordinator at ACM, CEG</li>
