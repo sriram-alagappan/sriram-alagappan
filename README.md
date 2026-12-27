@@ -89,8 +89,8 @@
 <p align="center">
   <a href="https://leetcode.com/u/sriram_211207/">
     <img
-      src="https://img.shields.io/badge/LeetCode-330%2B%20Problems%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"
-      alt="330+ LeetCode Problems Solved"
+      src="https://img.shields.io/badge/LeetCode-400%2B%20Problems%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"
+      alt="400+ LeetCode Problems Solved"
     />
   </a>
 </p>
